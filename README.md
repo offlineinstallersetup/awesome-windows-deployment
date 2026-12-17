@@ -40,6 +40,7 @@ Maintained by **[OfflineInstallerSetup.com](https://offlineinstallersetup.com)**
 - **[Microsoft Win32 Content Prep Tool](https://github.com/microsoft/Microsoft-Win32-Content-Prep-Tool)** — Creates `.intunewin` packages for Intune.
 - **[Advanced Installer](https://www.advancedinstaller.com/)** — MSI/MSIX authoring and repackaging.
 - **[MSIX Packaging Tool](https://learn.microsoft.com/en-us/windows/msix/packaging-tool/tool-overview)** — Convert legacy installers to MSIX.
+- **[NorahPacker](https://norahpacker.com/)** — Windows packaging tool for Intune: finds the newest installer (winget, GitHub, vendor URL or local file), builds the `.intunewin`, writes the install/uninstall commands and detection rules, and smoke-tests the package in Windows Sandbox. Free for organizations under 50 computers.
 
 ## Configuration management
 
@@ -52,6 +53,7 @@ Maintained by **[OfflineInstallerSetup.com](https://offlineinstallersetup.com)**
 - **[PowerShell](https://learn.microsoft.com/en-us/powershell/)** — The backbone of Windows automation.
 - **[Silent Install Cheatsheet](https://github.com/offlineinstallersetup/silent-install-cheatsheet)** — Per-app unattended switches.
 - **[Enterprise Software Deployment](https://github.com/offlineinstallersetup/enterprise-software-deployment)** — Workflow + detection guides.
+- **[intunewin-sandbox-test](https://github.com/brycessanders-a11y/intunewin-sandbox-test)** — Free MIT PowerShell harness that runs install, detection and uninstall in Windows Sandbox and writes a JSON result.
 
 ## Software sources
 
